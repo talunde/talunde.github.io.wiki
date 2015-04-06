@@ -14,3 +14,6 @@ A short 100 word bio about my self.
 ## Experience
 
 ## Skill Set
+* Energetic
+* Quick on my feet
+* Honest
