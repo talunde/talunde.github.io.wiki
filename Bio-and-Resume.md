@@ -1,13 +1,10 @@
 # Bio
-
-A short 100 word bio about my self.
-
+Being from a small farm town, Wilbur, I find that I look at life a little more simply than most. I am super easy going, I look at most life situations positively and deem them achievable. I am energetic, outgoing, and known to always have a smile on my face. My work ethic is of a farm girl, always hard working and don't stop for the day until the job is done. In my free time I love to go snowboarding, four-wheeler trips, camping and I love anything and everything about the water! I enjoy interior design, refurbishing furniture and home décor; I love getting dirty in my garden and fixing up anything around the house. What I love most about my hobbies is coming up with ways to make a living off of what I enjoy to do- entrepreneur at heart. 
 
 # Resume
 
-## Contact Information
-
-Tara May Lunde
+## Objective
+To provide the best positive team effort possible. To strive for excellence in every situation. Innovate ways to overcome challenges and milestones, every day. To provide our customer with the best service possible every single day. To be a part of a team with similar goals and ideas. Motivate, mentor and guide others when needed.
 
 ## Education
 Lakeside High School- 4 years, graduated in 2010
