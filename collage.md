@@ -1,8 +1,24 @@
 ## Videos
 
-[Maroon 5 "Sugar"](https://www.youtube.com/watch?v=09R8_2nJtjg&list=RD09R8_2nJtjg)
+[Maroon 5 "Sugar"] (https://www.youtube.com/watch?v=09R8_2nJtjg)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/09R8_2nJtjg?list=RD09R8_2nJtjg" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/09R8_2nJtjg" frameborder="0" allowfullscreen></iframe>
+
+[Marty Schwartz "Absolute Super Beginner Guitar Lesson Your First Guitar Lesson"] (https://www.youtube.com/watch?t=17&v=llNuwhZWXKA)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/llNuwhZWXKA" frameborder="0" allowfullscreen></iframe>
+
+[Property Brothers "Season 6- Episode 2"] (https://www.youtube.com/watch?v=vbLB-s-ZZ1Y)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/vbLB-s-ZZ1Y" frameborder="0" allowfullscreen></iframe>
+
+["Best funny and cute cat video compilation"] (https://www.youtube.com/watch?v=p2H5YVfZVFw)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/p2H5YVfZVFw" frameborder="0" allowfullscreen></iframe>
+
+["ride or die"] (https://www.youtube.com/watch?v=0qM06vroayw)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0qM06vroayw" frameborder="0" allowfullscreen></iframe>
 
 ## Audio
 
